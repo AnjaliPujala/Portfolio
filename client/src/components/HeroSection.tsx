@@ -6,14 +6,6 @@ export default function HeroSection() {
     <section id="home" className="min-h-screen flex items-center justify-center pt-20">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="mb-8">
-            <img 
-              src="https://images.unsplash.com/photo-1494790108755-2616b612b5cc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=387&h=387" 
-              alt="Anjali Pujala - Professional headshot" 
-              className="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary/20 shadow-2xl" 
-              data-testid="hero-profile-image"
-            />
-          </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6" data-testid="hero-title">
             <span className="text-foreground">Hi, I'm </span>

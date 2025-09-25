@@ -17,25 +17,10 @@ export default function SkillsSection() {
                   <Code className="text-primary" size={24} />
                   <h3 className="text-xl font-bold text-foreground">Programming</h3>
                 </div>
-                <div className="space-y-3">
-                  <div className="flex justify-between items-center">
-                    <span className="text-foreground">Java</span>
-                    <div className="w-20 h-2 bg-muted rounded-full">
-                      <div className="w-full h-full bg-primary rounded-full"></div>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-foreground">Python</span>
-                    <div className="w-20 h-2 bg-muted rounded-full">
-                      <div className="w-5/6 h-full bg-primary rounded-full"></div>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span className="text-foreground">SQL</span>
-                    <div className="w-20 h-2 bg-muted rounded-full">
-                      <div className="w-4/5 h-full bg-primary rounded-full"></div>
-                    </div>
-                  </div>
+                <div className="flex flex-wrap gap-2">
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Java</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Python</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">SQL</span>
                 </div>
               </div>
             </div>
@@ -51,6 +36,11 @@ export default function SkillsSection() {
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Data Structures</span>
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Algorithms</span>
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Machine Learning</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">DBMS</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Operating Systems</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Computer Networks</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">OOPs</span>
+                  <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Low Level Design</span>
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">React.js</span>
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Node.js</span>
                   <span className="bg-muted text-muted-foreground px-3 py-1 rounded-full text-sm">Azure Cloud</span>
